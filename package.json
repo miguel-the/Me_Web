@@ -1,0 +1,32 @@
+{
+  "name": "me_web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "esbuild server.jsx --bundle --jsx=automatic --platform=node --format=esm --packages=external --outfile=build/server.js",
+    "start": "npm run build && node build/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miguel-the/Me_Web.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/miguel-the/Me_Web/issues"
+  },
+  "homepage": "https://github.com/miguel-the/Me_Web#readme",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
